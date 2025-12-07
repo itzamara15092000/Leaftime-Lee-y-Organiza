@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title>Login y Registro</title>
+  <link rel="stylesheet" href="Login.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Estilos adicionales para mensajes */
+    .message {
+      text-align: center;
+      margin-top: 10px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <input type="checkbox" id="flip">
+    <div class="cover">
+      <div class="front">
+        <img src="images/inicio.jpg" alt="Imagen de inicio">
+        <div class="text">
+          <span class="text-1">Los libros son puertas <br> a otros mundos.</span>
+          <span class="text-2">REGRESAR</span>
+        </div>
+      </div>
+      <div class="back">
+        <img class="backImg" src="images/registro.jpg" alt="Imagen de registro">
+        <div class="text">
+          <span class="text-1">No hay mejor fragata <br> puede cambiar el curso del futuro.</span>
+          <span class="text-2">Emily Dickinson</span>
+        </div>
+      </div>
+    </div>
+    <div class="forms">
+      <div class="form-content">
+        <div class="login-form">
+          <div class="title">Iniciar Sesión</div>
+          <form id="loginForm" action=""> <div class="input-boxes">
+              <div class="input-box">
+                <i class="fas fa-envelope"></i>
+                <input type="text" id="loginEmail" placeholder="Inserta tu email" required> </div>
+              <div class="input-box">
+                <i class="fas fa-lock"></i>
+                <input type="password" id="loginPassword" placeholder="Inserta tu contraseña" required> </div>
+              <div class="text"><a href="#">¿Olvidaste tu contraseña?</a></div>
+              <div class="button input-box">
+                <input type="submit" value="Iniciar Sesión"> </div>
+              <div class="message" id="loginMensaje"></div> <div class="text sign-up-text">¿No tienes una cuenta? <label for="flip">Registrarse</label></div>
+            </div>
+          </form>
+        </div>
+      <a href="index.html"></a>
+        <div class="signup-form">
+          <div class="title">Registrarse</div>
+          <form id="signupForm" action="#"> <div class="input-boxes">
+              <div class="input-box">
+                <i class="fas fa-user"></i>
+                <input type="text" id="signupName" placeholder="Inserta tu nombre" required> </div>
+              <div class="input-box">
+                <i class="fas fa-envelope"></i>
+                <input type="text" id="signupEmail" placeholder="Inserta tu email" required> </div>
+              <div class="input-box">
+                <i class="fas fa-lock"></i>
+                <input type="password" id="signupPassword" placeholder="Inserta tu contraseña" required> </div>
+              <div class="button input-box"> 
+                <input type="submit" value="Registrarse"> </div>
+              <div class="message" id="signupMensaje"></div> <div class="text sign-up-text">¿Ya tienes una cuenta? <label for="flip">Iniciar Sesión</label></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

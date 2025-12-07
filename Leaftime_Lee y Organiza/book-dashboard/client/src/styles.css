@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  background: #0e0f11;
+  color: #fff;
+  font-family: sans-serif;
+}
+
+.layout {
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  background: #111317;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar h2 {
+  margin-bottom: 10px;
+}
+
+.sidebar-btn {
+  background: #1a1c20;
+  border: none;
+  padding: 10px;
+  color: #c9c9c9;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sidebar-btn.active {
+  background: #4573ff;
+  color: #fff;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  background: #16181d;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.form input,
+.form select {
+  padding: 10px;
+  background: #111317;
+  border: 1px solid #2b2d31;
+  color: #fff;
+  border-radius: 6px;
+}
+
+.btn-save {
+  grid-column: span 3;
+  padding: 12px;
+  background: #4573ff;
+  border: none;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #16181d;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.table th,
+.table td {
+  padding: 10px;
+  border-bottom: 1px solid #222;
+}
+
+.actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
