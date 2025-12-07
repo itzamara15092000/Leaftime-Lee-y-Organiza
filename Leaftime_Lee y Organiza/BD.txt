@@ -1,0 +1,6 @@
+{
+  "title": "Ejemplo libro",
+  "author": "Yo",
+  "status": "Pendiente",
+  "progress": 0
+}
